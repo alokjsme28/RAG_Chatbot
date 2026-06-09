@@ -1,0 +1,13 @@
+langchain
+langchain-chroma 
+langchain_classic 
+langchain-huggingface 
+langchain-core 
+langchain-community 
+PyMuPDF 
+ChromaDb 
+langchain-text-splitters 
+boto3 
+rank_bm25
+sentence-transformers
+streamlit
